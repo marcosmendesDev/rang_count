@@ -1,0 +1,17 @@
+{
+  "name": "conta-rango",
+  "version": "1.0.0",
+  "main": "dist/app.js",
+  "scripts": {
+    "start": "ts-node src/contarango.ts",
+    "build": "src"
+  },
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.5.1",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.2.2"
+  }
+}

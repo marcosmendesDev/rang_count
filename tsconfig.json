@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",                // Versão do JavaScript gerado
+    "module": "commonjs",              // Para rodar no Node.js
+    "esModuleInterop": true,           // Permite importações do tipo ES6 em pacotes CommonJS
+    "strict": true,                    // Ativa várias verificações rigorosas
+    "skipLibCheck": true,              // Pula checagem de tipos em libs externas para acelerar
+    "forceConsistentCasingInFileNames": true, // Evita inconsistências de nome de arquivo
+    "outDir": "./dist",                // Pasta para código compilado
+    "rootDir": "./src",                // Pasta com código fonte
+    "types": ["node"]                  // Importa tipos do Node.js
+  },
+  "include": ["src/**/*"],             // Inclui todos os arquivos .ts dentro de src
+  "exclude": ["node_modules", "dist"] // Exclui essas pastas da compilação
+}
